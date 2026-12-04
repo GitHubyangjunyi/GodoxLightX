@@ -1,5 +1,5 @@
 {
-  "originHash" : "ba3c72a8890c83be0d3fc996575f58c0ffaf21751a6a6f9cb32d993e88fd62aa",
+  "originHash" : "5959f9c0531dcfb1311ed4fe26a36617205a76530e1677d58b8c30ad60f0720c",
   "pins" : [
     {
       "identity" : "alamofire",
@@ -114,8 +114,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/SnapKit/SnapKit",
       "state" : {
-        "revision" : "e27a338a03a5f388de759da63f9baf7988ed9e00",
-        "version" : "6.0.0"
+        "branch" : "develop",
+        "revision" : "250529bec615066185ff328984855101820fcbee"
       }
     },
     {
@@ -134,6 +134,15 @@
       "state" : {
         "revision" : "05591bc0047e41e0e1d98135c6bc457192a72d39",
         "version" : "1.2.1"
+      }
+    },
+    {
+      "identity" : "then",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/devxoul/Then",
+      "state" : {
+        "branch" : "main",
+        "revision" : "21910ae00ddbb5378338bb288460cdd838f897df"
       }
     },
     {

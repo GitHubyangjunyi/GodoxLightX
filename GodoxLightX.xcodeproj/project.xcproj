@@ -107,6 +107,12 @@
       "version": {
         "up-to-next-major-version": "7.12.1",
       },
+    }, {
+      "kind": "local",
+      "path": "SubModules/DevelopKit",
+    }, {
+      "kind": "local",
+      "path": "SubModules/MeshKit",
     },
   ],
   "files": [
