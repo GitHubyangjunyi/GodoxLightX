@@ -10,6 +10,99 @@
       "Base",
     ],
   },
+  "packages": [
+    {
+      "kind": "remote",
+      "repository": "https://github.com/RxSwiftCommunity/RxGRDB.git",
+      "version": {
+        "up-to-next-major-version": "1.0.0",
+      },
+    }, {
+      "kind": "remote",
+      "repository": "https://github.com/intsig171/SmartCodable.git",
+      "version": {
+        "up-to-next-major-version": "7.0.1",
+      },
+    }, {
+      "kind": "remote",
+      "repository": "https://github.com/devicekit/DeviceKit.git",
+      "version": {
+        "up-to-next-major-version": "5.10.0",
+      },
+    }, {
+      "kind": "remote",
+      "repository": "https://github.com/krzyzanowskim/CryptoSwift.git",
+      "version": {
+        "up-to-next-major-version": "1.10.0",
+      },
+    }, {
+      "kind": "remote",
+      "repository": "https://github.com/onevcat/Kingfisher",
+      "version": {
+        "up-to-next-major-version": "8.17.0",
+      },
+    }, {
+      "kind": "remote",
+      "repository": "https://github.com/SnapKit/SnapKit",
+      "version": {
+        "up-to-next-major-version": "6.0.0",
+      },
+    }, {
+      "kind": "remote",
+      "repository": "https://github.com/daltoniam/Starscream.git",
+      "version": {
+        "up-to-next-major-version": "4.0.8",
+      },
+    }, {
+      "kind": "remote",
+      "repository": "https://github.com/scalessec/Toast-Swift",
+      "version": {
+        "up-to-next-major-version": "5.1.1",
+      },
+    }, {
+      "kind": "remote",
+      "repository": "https://github.com/ZipArchive/ZipArchive",
+      "version": {
+        "up-to-next-major-version": "2.6.0",
+      },
+    }, {
+      "kind": "remote",
+      "repository": "https://github.com/samiyr/SwiftyPing",
+      "version": {
+        "up-to-next-major-version": "1.0.0",
+      },
+    }, {
+      "kind": "remote",
+      "repository": "https://github.com/SebastianBoldt/Jelly",
+      "version": {
+        "up-to-next-major-version": "2.3.0",
+      },
+    }, {
+      "kind": "remote",
+      "repository": "https://github.com/airbnb/lottie-spm.git",
+      "version": {
+        "up-to-next-major-version": "4.6.1",
+      },
+    }, {
+      "kind": "remote",
+      "repository": "https://github.com/Alamofire/Alamofire.git",
+      "version": {
+        "up-to-next-major-version": "5.12.2",
+      },
+    }, {
+      "kind": "remote",
+      "repository": "https://github.com/zgjff/JJCarouselView",
+      "version": {
+        "up-to-next-major-version": "0.1.1",
+      },
+    }, {
+      "kind": "remote",
+      "repository": "https://github.com/pujiaxin33/JXSegmentedView",
+      "version": {
+        "up-to-next-major-version": "1.4.1",
+      },
+    },
+  ],
   "files": [
     { "kind": "folder", "path": "GodoxLightX", "target-membership": [ "GodoxLightX" ] },
     {
@@ -30,6 +123,65 @@
         "compile-sources",
         "frameworks",
         "resources",
+      ],
+      "package-product-members": [
+        {
+          "package": "Alamofire",
+          "product-name": "Alamofire",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "CryptoSwift",
+          "product-name": "CryptoSwift",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "DeviceKit",
+          "product-name": "DeviceKit",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "JJCarouselView",
+          "product-name": "JJCarouselView",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "JXSegmentedView",
+          "product-name": "JXSegmentedView",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "Jelly",
+          "product-name": "Jelly",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "Kingfisher",
+          "product-name": "Kingfisher",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "SmartCodable",
+          "product-name": "SmartCodable",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "SnapKit",
+          "product-name": "SnapKit",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "Starscream",
+          "product-name": "Starscream",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "SwiftyPing",
+          "product-name": "SwiftyPing",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "Toast-Swift",
+          "product-name": "Toast",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "ZipArchive",
+          "product-name": "ZipArchive",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "lottie-spm",
+          "product-name": "Lottie",
+          "build-phase": { "build-phase": "frameworks" },
+        },
       ],
       "build-settings": {
         "CODE_SIGN_STYLE": "Automatic",
