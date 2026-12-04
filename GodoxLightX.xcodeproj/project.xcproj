@@ -15,7 +15,7 @@
       "kind": "remote",
       "repository": "https://github.com/RxSwiftCommunity/RxGRDB.git",
       "version": {
-        "up-to-next-major-version": "1.0.0",
+        "branch": "master",
       },
     }, {
       "kind": "remote",
@@ -101,6 +101,12 @@
       "version": {
         "up-to-next-major-version": "1.4.1",
       },
+    }, {
+      "kind": "remote",
+      "repository": "https://github.com/groue/GRDB.swift",
+      "version": {
+        "up-to-next-major-version": "1.0.0",
+      },
     },
   ],
   "files": [
@@ -136,6 +142,10 @@
         }, {
           "package": "DeviceKit",
           "product-name": "DeviceKit",
+          "build-phase": { "build-phase": "frameworks" },
+        }, {
+          "package": "GRDB",
+          "product-name": "GRDB",
           "build-phase": { "build-phase": "frameworks" },
         }, {
           "package": "JJCarouselView",
@@ -200,7 +210,7 @@
         "INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]": "UIStatusBarStyleDefault",
         "INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]": "UIStatusBarStyleDefault",
         "INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad": "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight",
-        "INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone": "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight",
+        "INFOPLIST_KEY_UISupportsDocumentBrowser": "YES",
         "LD_RUNPATH_SEARCH_PATHS": "@executable_path/Frameworks",
         "LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]": "@executable_path/../Frameworks",
         "MARKETING_VERSION": "1.0",
